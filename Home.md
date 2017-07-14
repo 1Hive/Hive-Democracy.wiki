@@ -19,7 +19,7 @@ Another component of an ideal liquid democracy is the ability to conditionally d
 We are exploring ways that this could be feasible on chain, as well as what it might look like as a client side application. 
 
 #### Ability to change your delegate or vote directly anytime before the votes are officially tallied
-A critical property of liquid democracy is the ability for voters to constantly monitor the status their trusted delegate as the current standing of the vote and decide to step in and override their delegates decision. This is a significant check against any powerful delegate from defecting from the public interest for private gain. 
+A critical property of liquid democracy is the ability for voters to constantly monitor the position of their trusted delegate and the current standing of the vote and decide to step in and override their delegates decision. This is a significant check against any powerful delegate from defecting from the public interest for private gain and helps facilitate discussion and compromises around an issue. 
 
 #### Ability to display the users current position based on their, or their delegates current vote
 A user could choose to override or change their delegates because the have strong feelings about an issue, however, to reinforce the trust between voters and their delegate chain all voters should be able to see their delegates current position on an issue. 
